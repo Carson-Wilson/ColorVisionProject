@@ -41,3 +41,12 @@ This color is most susceptible to green colorblindness. (Deutranomaly/Deuteranop
 
 Both colors have RGB values distant enough to be properly distinguishable from each other.
 ```
+
+**version 2.0 Updates**
+
+This program is now compatible with hexadecimal colors, with hexadecimal values being converted to RGB values that the program can use.
+Users will be prompted if they want to use RGB or hexadecimal values at the start of the program.
+The program can now also save distinguishable color values to other files using fstream.
+Users will be given the option to save two color values if they are determined to be distinguishable from each other.
+Functions have been added for determining colorblindness a color is most susceptible to, and for determining how close two red, green, or blue values are to each other.
+Fixed a bug where the program would loop if only the blue values of the colors were distant from each other.
