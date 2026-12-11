@@ -50,3 +50,10 @@ The program can now also save distinguishable color values to other files using 
 Users will be given the option to save two color values if they are determined to be distinguishable from each other.
 Functions have been added for determining colorblindness a color is most susceptible to, and for determining how close two red, green, or blue values are to each other.
 Fixed a bug where the program would loop if only the blue values of the colors were distant from each other.
+
+**version 3.0 Updates**
+Updated to program to use classes for colors rather than individual variables and functions.
+Made the program easier to understand, and prevented users from entering RGB values below 0 or above 255.
+The RGB values of two colors are displayed along with the hex values if the user chose to enter hex values.
+Fixed a bug where the program would continue to ask the user if they wanted to save their values in another file if they chose not to do so.
+Fixed a bug where the program would not display the RGB values of two colors and what forms of colorblindness both colors are susceptible to if two nondistinguishable hex values were inputted followed by two RGB values.
